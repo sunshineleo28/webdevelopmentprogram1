@@ -1,0 +1,85 @@
+/* Page Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fffbea;
+}
+
+/* Header Section */
+header {
+    text-align: center;
+    background: #ff4d4d;
+    padding: 40px 20px;
+    color: white;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+}
+
+header h1 {
+    font-size: 40px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Menu Section */
+.menu {
+    padding: 30px;
+    text-align: center;
+}
+
+.menu h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.menu-items {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    width: 200px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    padding-bottom: 15px;
+}
+
+.card img {
+    width: 100%;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+}
+
+.card p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Contact Section */
+.contact {
+    padding: 30px;
+    text-align: center;
+    background: #fff2d6;
+    margin-top: 30px;
+}
+
+.contact h2 {
+    font-size: 28px;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
